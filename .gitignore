@@ -1,0 +1,34 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+output_videos
+*.pt
+training/football-players-detection-1/football-players-detection-1
+runs
+
+# ---- Environment variables ----
+.env
+
+# ---- Jupyter Notebook ----
+.ipynb_checkpoints/
+
+# ---- Logs & Outputs ----
+*.log
+*.out
+*.err
+
+# ---- OS specific ----
+.DS_Store
+Thumbs.db
+
+# ---- IDE / Editor ----
+.vscode/
+.idea/
+
+# ---- Build / Distribution ----
+build/
+dist/
+*.egg-info/
